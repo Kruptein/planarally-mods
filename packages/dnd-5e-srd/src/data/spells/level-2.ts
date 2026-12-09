@@ -1,3 +1,5 @@
+import { link } from "../links.ts";
+
 import { spell } from "./helpers.ts";
 
 export const level2Spells = [
@@ -99,7 +101,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["wizard"],
         },
-        "You place an illusion on a creature or an object you touch so that divination spells reveal false information about it. The target can be a willing creature or an object that isn’t being carried or worn by another creature.\n\nWhen you cast the spell, choose one or both of the following effects. The effect lasts for the duration. If you cast this spell on the same creature or object every day for 30 days, placing the same effect on it each time, the illusion lasts until it is dispelled.\n\n**False Aura.** You change the way the target appears to spells and magical effects, such as detect magic, that detect magical auras. You can make a nonmagical object appear magical, a magical object appear nonmagical, or change the object’s magical aura so that it appears to belong to a specific school of magic that you choose. When you use this effect on an object, you can make the false magic apparent to any creature that handles the item.\n\n**Mask.** You change the way the target appears to spells and magical effects that detect creature types, such as a paladin’s Divine Sense or the trigger of a [symbol](compendium:srd-5-1/symbol) spell. You choose a creature type and other spells and magical effects treat the target as if it were a creature of that type or of that alignment.",
+        `You place an illusion on a creature or an object you touch so that divination spells reveal false information about it. The target can be a willing creature or an object that isn’t being carried or worn by another creature.\n\nWhen you cast the spell, choose one or both of the following effects. The effect lasts for the duration. If you cast this spell on the same creature or object every day for 30 days, placing the same effect on it each time, the illusion lasts until it is dispelled.\n\n**False Aura.** You change the way the target appears to spells and magical effects, such as detect magic, that detect magical auras. You can make a nonmagical object appear magical, a magical object appear nonmagical, or change the object’s magical aura so that it appears to belong to a specific school of magic that you choose. When you use this effect on an object, you can make the false magic apparent to any creature that handles the item.\n\n**Mask.** You change the way the target appears to spells and magical effects that detect creature types, such as a paladin’s Divine Sense or the trigger of a ${link("symbol")} spell. You choose a creature type and other spells and magical effects treat the target as if it were a creature of that type or of that alignment.`,
     ),
     spell(
         "augury",
@@ -151,7 +153,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["bard", "cleric", "sorcerer", "wizard"],
         },
-        "You can blind or deafen a foe. Choose one creature that you can see within range to make a Constitution saving throw. If it fails, the target is either [blinded](compendium:srd-5-1/blinded) or [deafened](compendium:srd-5-1/deafened) (your choice) for the duration. At the end of each of its turns, the target can make a Constitution saving throw. On a success, the spell ends.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.",
+        `You can blind or deafen a foe. Choose one creature that you can see within range to make a Constitution saving throw. If it fails, the target is either ${link("blinded")} or ${link("deafened")} (your choice) for the duration. At the end of each of its turns, the target can make a Constitution saving throw. On a success, the spell ends.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.`,
     ),
     spell(
         "blur",
@@ -183,7 +185,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["paladin"],
         },
-        "The next time you hit a creature with a weapon attack before this spell ends, the weapon gleams with astral radiance as you strike. The attack deals an extra 2d6 radiant damage to the target, which becomes visible if it’s [invisible](compendium:srd-5-1/invisible), and the target sheds dim light in a 5-foot radius and can’t become [invisible](compendium:srd-5-1/invisible) until the spell ends.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, the extra damage increases by 1d6 for each slot level above 2nd.",
+        `The next time you hit a creature with a weapon attack before this spell ends, the weapon gleams with astral radiance as you strike. The attack deals an extra 2d6 radiant damage to the target, which becomes visible if it’s ${link("invisible")}, and the target sheds dim light in a 5-foot radius and can’t become ${link("invisible")} until the spell ends.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, the extra damage increases by 1d6 for each slot level above 2nd.`,
     ),
     spell(
         "calm-emotions",
@@ -199,7 +201,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["bard", "cleric"],
         },
-        "You attempt to suppress strong emotions in a group of people. Each humanoid in a 20-foot-radius sphere centered on a point you choose within range must make a Charisma saving throw; a creature can choose to fail this saving throw if it wishes. If a creature fails its saving throw, choose one of the following two effects.\n\nYou can suppress any effect causing a target to be [charmed](compendium:srd-5-1/charmed) or [frightened](compendium:srd-5-1/frightened). When this spell ends, any suppressed effect resumes, provided that its duration has not expired in the meantime.\n\nAlternatively, you can make a target indifferent about creatures of your choice that it is hostile toward. This indifference ends if the target is attacked or harmed by a spell or if it witnesses any of its friends being harmed. When the spell ends, the creature becomes hostile again, unless the GM rules otherwise.",
+        `You attempt to suppress strong emotions in a group of people. Each humanoid in a 20-foot-radius sphere centered on a point you choose within range must make a Charisma saving throw; a creature can choose to fail this saving throw if it wishes. If a creature fails its saving throw, choose one of the following two effects.\n\nYou can suppress any effect causing a target to be ${link("charmed")} or ${link("frightened")}. When this spell ends, any suppressed effect resumes, provided that its duration has not expired in the meantime.\n\nAlternatively, you can make a target indifferent about creatures of your choice that it is hostile toward. This indifference ends if the target is attacked or harmed by a spell or if it witnesses any of its friends being harmed. When the spell ends, the creature becomes hostile again, unless the GM rules otherwise.`,
     ),
     spell(
         "continual-flame",
@@ -279,7 +281,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["bard", "cleric", "druid", "sorcerer"],
         },
-        "You touch a creature and bestow upon it a magical enhancement. Choose one of the following effects; the target gains that effect until the spell ends.\n\n**Bear’s Endurance.** The target has advantage on Constitution checks. It also gains 2d6 temporary hit points, which are lost when the spell ends.\n\n**Bull’s Strength.** The target has advantage on Strength checks, and his or her carrying capacity doubles.\n\n**Cat’s Grace.** The target has advantage on Dexterity checks. It also doesn’t take damage from falling 20 feet or less if it isn’t [incapacitated](compendium:srd-5-1/incapacitated).\n\n**Eagle’s Splendor.** The target has advantage on Charisma checks.\n\n**Fox’s Cunning.** The target has advantage on Intelligence checks.\n\n**Owl’s Wisdom.** The target has advantage on Wisdom checks.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.",
+        `You touch a creature and bestow upon it a magical enhancement. Choose one of the following effects; the target gains that effect until the spell ends.\n\n**Bear’s Endurance.** The target has advantage on Constitution checks. It also gains 2d6 temporary hit points, which are lost when the spell ends.\n\n**Bull’s Strength.** The target has advantage on Strength checks, and his or her carrying capacity doubles.\n\n**Cat’s Grace.** The target has advantage on Dexterity checks. It also doesn’t take damage from falling 20 feet or less if it isn’t ${link("incapacitated")}.\n\n**Eagle’s Splendor.** The target has advantage on Charisma checks.\n\n**Fox’s Cunning.** The target has advantage on Intelligence checks.\n\n**Owl’s Wisdom.** The target has advantage on Wisdom checks.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.`,
     ),
     spell(
         "enlarge-reduce",
@@ -311,7 +313,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["bard", "warlock"],
         },
-        "You weave a distracting string of words, causing creatures of your choice that you can see within range and that can hear you to make a Wisdom saving throw. Any creature that can’t be [charmed](compendium:srd-5-1/charmed) succeeds on this saving throw automatically, and if you or your companions are fighting a creature, it has advantage on the save. On a failed save, the target has disadvantage on Wisdom (Perception) checks made to perceive any creature other than you until the spell ends or until the target can no longer hear you. The spell ends if you are [incapacitated](compendium:srd-5-1/incapacitated) or can no longer speak.",
+        `You weave a distracting string of words, causing creatures of your choice that you can see within range and that can hear you to make a Wisdom saving throw. Any creature that can’t be ${link("charmed")} succeeds on this saving throw automatically, and if you or your companions are fighting a creature, it has advantage on the save. On a failed save, the target has disadvantage on Wisdom (Perception) checks made to perceive any creature other than you until the spell ends or until the target can no longer hear you. The spell ends if you are ${link("incapacitated")} or can no longer speak.`,
     ),
     spell(
         "find-steed",
@@ -343,7 +345,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["cleric", "druid", "ranger"],
         },
-        "You sense the presence of any trap within range that is within line of sight. A trap, for the purpose of this spell, includes anything that would inflict a sudden or unexpected effect you consider harmful or undesirable, which was specifically intended as such by its creator. Thus, the spell would sense an area affected by the [alarm](compendium:srd-5-1/alarm) spell, a glyph of warding, or a mechanical pit trap, but it would not reveal a natural weakness in the floor, an unstable ceiling, or a hidden sinkhole.\n\nThis spell merely reveals that a trap is present. You don’t learn the location of each trap, but you do learn the general nature of the danger posed by a trap you sense.",
+        `You sense the presence of any trap within range that is within line of sight. A trap, for the purpose of this spell, includes anything that would inflict a sudden or unexpected effect you consider harmful or undesirable, which was specifically intended as such by its creator. Thus, the spell would sense an area affected by the ${link("alarm")} spell, a glyph of warding, or a mechanical pit trap, but it would not reveal a natural weakness in the floor, an unstable ceiling, or a hidden sinkhole.\n\nThis spell merely reveals that a trap is present. You don’t learn the location of each trap, but you do learn the general nature of the danger posed by a trap you sense.`,
     ),
     spell(
         "flame-blade",
@@ -448,7 +450,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["bard", "cleric", "druid", "sorcerer", "warlock", "wizard"],
         },
-        "Choose a humanoid that you can see within range. The target must succeed on a Wisdom saving throw or be [paralyzed](compendium:srd-5-1/paralyzed) for the duration. At the end of each of its turns, the target can make another Wisdom saving throw. On a success, the spell ends on the target.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional humanoid for each slot level above 2nd. The humanoids must be within 30 feet of each other when you target them.",
+        `Choose a humanoid that you can see within range. The target must succeed on a Wisdom saving throw or be ${link("paralyzed")} for the duration. At the end of each of its turns, the target can make another Wisdom saving throw. On a success, the spell ends on the target.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional humanoid for each slot level above 2nd. The humanoids must be within 30 feet of each other when you target them.`,
     ),
     spell(
         "invisibility",
@@ -464,7 +466,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["bard", "sorcerer", "warlock", "wizard"],
         },
-        "A creature you touch becomes [invisible](compendium:srd-5-1/invisible) until the spell ends. Anything the target is wearing or carrying is [invisible](compendium:srd-5-1/invisible) as long as it is on the target’s person. The spell ends for a target that attacks or casts a spell.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.",
+        `A creature you touch becomes ${link("invisible")} until the spell ends. Anything the target is wearing or carrying is ${link("invisible")} as long as it is on the target’s person. The spell ends for a target that attacks or casts a spell.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.`,
     ),
     spell(
         "knock",
@@ -496,7 +498,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["bard", "cleric", "druid", "paladin", "ranger"],
         },
-        "You touch a creature and can end either one disease or one condition afflicting it. The condition can be [blinded](compendium:srd-5-1/blinded), [deafened](compendium:srd-5-1/deafened), [paralyzed](compendium:srd-5-1/paralyzed), or [poisoned](compendium:srd-5-1/poisoned).",
+        `You touch a creature and can end either one disease or one condition afflicting it. The condition can be ${link("blinded")}, ${link("deafened")}, ${link("paralyzed")}, or ${link("poisoned")}.`,
     ),
     spell(
         "levitate",
@@ -689,7 +691,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["cleric", "druid", "paladin", "ranger"],
         },
-        "You touch a creature. If it is [poisoned](compendium:srd-5-1/poisoned), you neutralize the poison. If more than one poison afflicts the target, you neutralize one poison that you know is present, or you neutralize one at random.\n\nFor the duration, the target has advantage on saving throws against being [poisoned](compendium:srd-5-1/poisoned), and it has resistance to poison damage.",
+        `You touch a creature. If it is ${link("poisoned")}, you neutralize the poison. If more than one poison afflicts the target, you neutralize one poison that you know is present, or you neutralize one at random.\n\nFor the duration, the target has advantage on saving throws against being ${link("poisoned")}, and it has resistance to poison damage.`,
     ),
     spell(
         "ray-of-enfeeblement",
@@ -725,7 +727,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["wizard"],
         },
-        "You touch a length of rope that is up to 60 feet long. One end of the rope then rises into the air until the whole rope hangs perpendicular to the ground. At the upper end of the rope, an [invisible](compendium:srd-5-1/invisible) entrance opens to an extradimensional space that lasts until the spell ends.\n\nThe extradimensional space can be reached by climbing to the top of the rope. The space can hold as many as eight Medium or smaller creatures. The rope can be pulled into the space, making the rope disappear from view outside the space.\n\nAttacks and spells can’t cross through the entrance into or out of the extradimensional space, but those inside can see out of it as if through a 3-foot-by-5- foot window centered on the rope.\n\nAnything inside the extradimensional space drops out when the spell ends.",
+        `You touch a length of rope that is up to 60 feet long. One end of the rope then rises into the air until the whole rope hangs perpendicular to the ground. At the upper end of the rope, an ${link("invisible")} entrance opens to an extradimensional space that lasts until the spell ends.\n\nThe extradimensional space can be reached by climbing to the top of the rope. The space can hold as many as eight Medium or smaller creatures. The rope can be pulled into the space, making the rope disappear from view outside the space.\n\nAttacks and spells can’t cross through the entrance into or out of the extradimensional space, but those inside can see out of it as if through a 3-foot-by-5- foot window centered on the rope.\n\nAnything inside the extradimensional space drops out when the spell ends.`,
     ),
     spell(
         "scorching-ray",
@@ -761,7 +763,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["bard", "sorcerer", "wizard"],
         },
-        "For the duration, you see [invisible](compendium:srd-5-1/invisible) creatures and objects as if they were visible, and you can see into the Ethereal Plane. Ethereal creatures and objects appear ghostly and translucent.",
+        `For the duration, you see ${link("invisible")} creatures and objects as if they were visible, and you can see into the Ethereal Plane. Ethereal creatures and objects appear ghostly and translucent.`,
     ),
     spell(
         "shatter",
@@ -793,7 +795,7 @@ export const level2Spells = [
             ritual: true,
             classes: ["bard", "cleric", "ranger"],
         },
-        "For the duration, no sound can be created within or pass through a 20-foot-radius sphere centered on a point you choose within range. Any creature or object entirely inside the sphere is immune to thunder damage, and creatures are [deafened](compendium:srd-5-1/deafened) while entirely inside it. Casting a spell that includes a verbal component is impossible there.",
+        `For the duration, no sound can be created within or pass through a 20-foot-radius sphere centered on a point you choose within range. Any creature or object entirely inside the sphere is immune to thunder damage, and creatures are ${link("deafened")} while entirely inside it. Casting a spell that includes a verbal component is impossible there.`,
     ),
     spell(
         "spider-climb",
@@ -865,7 +867,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["bard", "sorcerer", "warlock", "wizard"],
         },
-        "You suggest a course of activity (limited to a sentence or two) and magically influence a creature you can see within range that can hear and understand you. Creatures that can’t be [charmed](compendium:srd-5-1/charmed) are immune to this effect. The suggestion must be worded in such a manner as to make the course of action sound reasonable. Asking the creature to stab itself, throw itself onto a spear, immolate itself, or do some other obviously harmful act ends the spell.\n\nThe target must make a Wisdom saving throw. On a failed save, it pursues the course of action you described to the best of its ability. The suggested course of action can continue for the entire duration. If the suggested activity can be completed in a shorter time, the spell ends when the subject finishes what it was asked to do.\n\nYou can also specify conditions that will trigger a special activity during the duration. For example, you might suggest that a knight give her warhorse to the first beggar she meets. If the condition isn’t met before the spell expires, the activity isn’t performed.\n\nIf you or any of your companions damage the target, the spell ends.",
+        `You suggest a course of activity (limited to a sentence or two) and magically influence a creature you can see within range that can hear and understand you. Creatures that can’t be ${link("charmed")} are immune to this effect. The suggestion must be worded in such a manner as to make the course of action sound reasonable. Asking the creature to stab itself, throw itself onto a spear, immolate itself, or do some other obviously harmful act ends the spell.\n\nThe target must make a Wisdom saving throw. On a failed save, it pursues the course of action you described to the best of its ability. The suggested course of action can continue for the entire duration. If the suggested activity can be completed in a shorter time, the spell ends when the subject finishes what it was asked to do.\n\nYou can also specify conditions that will trigger a special activity during the duration. For example, you might suggest that a knight give her warhorse to the first beggar she meets. If the condition isn’t met before the spell expires, the activity isn’t performed.\n\nIf you or any of your companions damage the target, the spell ends.`,
     ),
     spell(
         "warding-bond",
@@ -902,7 +904,7 @@ export const level2Spells = [
             ritual: false,
             classes: ["sorcerer", "wizard"],
         },
-        "You conjure a mass of thick, sticky webbing at a point of your choice within range. The webs fill a 20- foot cube from that point for the duration. The webs are difficult terrain and lightly obscure their area.\n\nIf the webs aren’t anchored between two solid masses (such as walls or trees) or layered across a floor, wall, or ceiling, the conjured web collapses on itself, and the spell ends at the start of your next turn. Webs layered over a flat surface have a depth of 5 feet.\n\nEach creature that starts its turn in the webs or that enters them during its turn must make a Dexterity saving throw. On a failed save, the creature is [restrained](compendium:srd-5-1/restrained) as long as it remains in the webs or until it breaks free.\n\nA creature [restrained](compendium:srd-5-1/restrained) by the webs can use its action to make a Strength check against your spell save DC. If it succeeds, it is no longer [restrained](compendium:srd-5-1/restrained).\n\nThe webs are flammable. Any 5-foot cube of webs exposed to fire burns away in 1 round, dealing 2d4 fire damage to any creature that starts its turn in the fire.",
+        `You conjure a mass of thick, sticky webbing at a point of your choice within range. The webs fill a 20- foot cube from that point for the duration. The webs are difficult terrain and lightly obscure their area.\n\nIf the webs aren’t anchored between two solid masses (such as walls or trees) or layered across a floor, wall, or ceiling, the conjured web collapses on itself, and the spell ends at the start of your next turn. Webs layered over a flat surface have a depth of 5 feet.\n\nEach creature that starts its turn in the webs or that enters them during its turn must make a Dexterity saving throw. On a failed save, the creature is ${link("restrained")} as long as it remains in the webs or until it breaks free.\n\nA creature ${link("restrained")} by the webs can use its action to make a Strength check against your spell save DC. If it succeeds, it is no longer ${link("restrained")}.\n\nThe webs are flammable. Any 5-foot cube of webs exposed to fire burns away in 1 round, dealing 2d4 fire damage to any creature that starts its turn in the fire.`,
     ),
     spell(
         "zone-of-truth",

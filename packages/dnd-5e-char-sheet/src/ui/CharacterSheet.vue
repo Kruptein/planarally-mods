@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from "vue";
 
-import { openedCharacterSheet } from "../context";
+import { closeCharacterSheet } from "../context";
 
 import CharacterPage from "./CharacterPage.vue";
 import { useOpenedSheetCharacter, useOpenedStats } from "./data";
@@ -14,7 +14,7 @@ const character = useOpenedSheetCharacter(stats);
 const emit = defineEmits<(e: "close" | "focus") => void>();
 
 function close(): void {
-    openedCharacterSheet.value = null;
+    closeCharacterSheet();
     emit("close");
 }
 

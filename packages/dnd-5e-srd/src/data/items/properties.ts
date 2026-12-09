@@ -1,17 +1,15 @@
 import type { CompendiumEntry } from "@planarally/mod-api";
 
-import type { SrdModTag } from "../../types/character.ts";
 import type { CompendiumId } from "../../types/compendium.ts";
 import type { WeaponPropertyRule } from "../../types/item.ts";
-
-const MOD: SrdModTag = "srd-5-1";
+import { link } from "../links.ts";
 
 export function weaponPropertyId(property: WeaponPropertyRule["property"]): CompendiumId<"weapon-property"> {
     return `weapon-property-${property}`;
 }
 
 export function weaponPropertyLink(text: string, property: WeaponPropertyRule["property"]): string {
-    return `[${text}](compendium:${MOD}/${weaponPropertyId(property)})`;
+    return link(weaponPropertyId(property), text);
 }
 
 function rule(

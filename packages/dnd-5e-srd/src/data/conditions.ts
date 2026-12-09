@@ -2,6 +2,8 @@ import type { CompendiumEntry } from "@planarally/mod-api";
 
 import type { CompendiumId } from "../types/compendium.ts";
 
+import { link } from "./links.ts";
+
 function condition(id: CompendiumId<"condition">, name: string, body: string): CompendiumEntry {
     return { id, name, body, schema: { system: "dnd-5e", kind: "condition" } };
 }
@@ -35,7 +37,7 @@ export const conditions = [
     condition(
         "grappled",
         "Grappled",
-        "- A grappled creature’s speed becomes 0, and it can’t benefit from any bonus to its speed.\n- The condition ends if the grappler is [incapacitated](compendium:srd-5-1/incapacitated).\n- The condition also ends if an effect removes the grappled creature from the reach of the grappler or grappling effect, such as when a creature is hurled away by the thunderwave spell.",
+        `- A grappled creature’s speed becomes 0, and it can’t benefit from any bonus to its speed.\n- The condition ends if the grappler is ${link("incapacitated")}.\n- The condition also ends if an effect removes the grappled creature from the reach of the grappler or grappling effect, such as when a creature is hurled away by the thunderwave spell.`,
     ),
     condition("incapacitated", "Incapacitated", "An incapacitated creature can’t take actions or reactions."),
     condition(
@@ -46,12 +48,12 @@ export const conditions = [
     condition(
         "paralyzed",
         "Paralyzed",
-        "- A paralyzed creature is [incapacitated](compendium:srd-5-1/incapacitated) and can’t move or speak.\n- The creature automatically fails Strength and Dexterity saving throws.\n- Attack rolls against the creature have advantage.\n- Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature.",
+        `- A paralyzed creature is ${link("incapacitated")} and can’t move or speak.\n- The creature automatically fails Strength and Dexterity saving throws.\n- Attack rolls against the creature have advantage.\n- Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature.`,
     ),
     condition(
         "petrified",
         "Petrified",
-        "- A petrified creature is transformed, along with any nonmagical object it is wearing or carrying, into a solid inanimate substance (usually stone). Its weight increases by a factor of ten, and it ceases aging.\n- The creature is [incapacitated](compendium:srd-5-1/incapacitated), can’t move or speak, and is unaware of its surroundings.\n- Attack rolls against the creature have advantage.\n- The creature automatically fails Strength and Dexterity saving throws.\n- The creature has resistance to all damage.\n- The creature is immune to poison and disease, although a poison or disease already in its system is suspended, not neutralized.",
+        `- A petrified creature is transformed, along with any nonmagical object it is wearing or carrying, into a solid inanimate substance (usually stone). Its weight increases by a factor of ten, and it ceases aging.\n- The creature is ${link("incapacitated")}, can’t move or speak, and is unaware of its surroundings.\n- Attack rolls against the creature have advantage.\n- The creature automatically fails Strength and Dexterity saving throws.\n- The creature has resistance to all damage.\n- The creature is immune to poison and disease, although a poison or disease already in its system is suspended, not neutralized.`,
     ),
     condition("poisoned", "Poisoned", "A poisoned creature has disadvantage on attack rolls and ability checks."),
     condition(
@@ -67,11 +69,11 @@ export const conditions = [
     condition(
         "stunned",
         "Stunned",
-        "- A stunned creature is [incapacitated](compendium:srd-5-1/incapacitated), can’t move, and can speak only falteringly.\n- The creature automatically fails Strength and Dexterity saving throws.\n- Attack rolls against the creature have advantage.",
+        `- A stunned creature is ${link("incapacitated")}, can’t move, and can speak only falteringly.\n- The creature automatically fails Strength and Dexterity saving throws.\n- Attack rolls against the creature have advantage.`,
     ),
     condition(
         "unconscious",
         "Unconscious",
-        "- An unconscious creature is [incapacitated](compendium:srd-5-1/incapacitated), can’t move or speak, and is unaware of its surroundings.\n- The creature drops whatever it’s holding and falls [prone](compendium:srd-5-1/prone).\n- The creature automatically fails Strength and Dexterity saving throws.\n- Attack rolls against the creature have advantage.\n- Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature.",
+        `- An unconscious creature is ${link("incapacitated")}, can’t move or speak, and is unaware of its surroundings.\n- The creature drops whatever it’s holding and falls ${link("prone")}.\n- The creature automatically fails Strength and Dexterity saving throws.\n- Attack rolls against the creature have advantage.\n- Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature.`,
     ),
 ];

@@ -1,5 +1,7 @@
 # CHANGELOG
 
+_See individual packages for mod specific changelogs._
+
 ## [2026-10-08]
 
 - Add 5e SRD 5.1 mod

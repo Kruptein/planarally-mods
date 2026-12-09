@@ -7,7 +7,7 @@ import type { CoinUnit, Coins, Item } from "./item.ts";
 
 // The SRD mod's tag. `api.getModApi<SrdModApi>(tag)` returns its api, undefined while the mod is not loaded.
 // The lookup is reactive, so a computed or watch follows the mod reloading.
-export type SrdModTag = "srd-5-1";
+export type SrdModTag = "planarally.dnd-srd-5-1";
 
 export interface SrdModApi {
     character: CharacterService;
