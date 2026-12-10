@@ -19,6 +19,7 @@
         "oxfmt": "^0.72.0",
         "oxlint": "^1.87.0",
         "oxlint-tsgolint": "^7.0.2003",
+        "smol-toml": "^1.9.1",
         "typescript": "^6.0.3"
     }
 }
