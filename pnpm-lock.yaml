@@ -33,8 +33,8 @@ importers:
   packages/dnd-5e-char-sheet:
     dependencies:
       '@planarally/mod-api':
-        specifier: ^0.7.0
-        version: 0.7.0(vite@8.3.2(@types/node@24.19.0)(sass-embedded@1.105.1)(sass@1.86.0))(vue@3.5.45(typescript@6.0.3))
+        specifier: ^0.8.0
+        version: 0.8.0(vite@8.3.2(@types/node@24.19.0)(sass-embedded@1.105.1)(sass@1.86.0))(vue@3.5.45(typescript@6.0.3))
       vue:
         specifier: ^3.5.44
         version: 3.5.45(typescript@6.0.3)
@@ -61,8 +61,8 @@ importers:
   packages/dnd-5e-srd:
     dependencies:
       '@planarally/mod-api':
-        specifier: ^0.7.0
-        version: 0.7.0(vite@8.3.2(@types/node@24.19.0)(sass-embedded@1.105.1)(sass@1.86.0))(vue@3.5.45(typescript@6.0.3))
+        specifier: ^0.8.0
+        version: 0.8.0(vite@8.3.2(@types/node@24.19.0)(sass-embedded@1.105.1)(sass@1.86.0))(vue@3.5.45(typescript@6.0.3))
       vue:
         specifier: ^3.5.44
         version: 3.5.45(typescript@6.0.3)
@@ -569,8 +569,8 @@ packages:
     peerDependencies:
       vue: ^3.5.0
 
-  '@planarally/mod-api@0.7.0':
-    resolution: {integrity: sha512-GomPLIcG3v0/IkybAeBVJjCNXla4SRkldPiOlVo9G3LsVQC1PYd2h/OW7RIMaQSZQLmM3Yu3qzg5HoIg+J8mJw==}
+  '@planarally/mod-api@0.8.0':
+    resolution: {integrity: sha512-JQ6tCdflzEjEVAezDVsi9EwyXUGLSYVw7zvr0NoRD8ka3bjTtbxXUaDxWITt4VUMXz4aFwxwKj2to55KpY/JXw==}
     peerDependencies:
       vite: ^8.0.0
       vue: ^3.5.0
@@ -1588,7 +1588,7 @@ snapshots:
     dependencies:
       vue: 3.5.45(typescript@6.0.3)
 
-  '@planarally/mod-api@0.7.0(vite@8.3.2(@types/node@24.19.0)(sass-embedded@1.105.1)(sass@1.86.0))(vue@3.5.45(typescript@6.0.3))':
+  '@planarally/mod-api@0.8.0(vite@8.3.2(@types/node@24.19.0)(sass-embedded@1.105.1)(sass@1.86.0))(vue@3.5.45(typescript@6.0.3))':
     dependencies:
       vue: 3.5.45(typescript@6.0.3)
     optionalDependencies:

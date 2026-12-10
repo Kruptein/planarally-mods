@@ -1,3 +1,5 @@
+import { link } from "../links.ts";
+
 import { spell } from "./helpers.ts";
 
 export const level1Spells = [
@@ -31,7 +33,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["bard", "druid", "ranger"],
         },
-        "This spell lets you convince a beast that you mean it no harm. Choose a beast that you can see within range. It must see and hear you. If the beast’s Intelligence is 4 or higher, the spell fails. Otherwise, the beast must succeed on a Wisdom saving throw or be [charmed](compendium:srd-5-1/charmed) by you for the spell’s duration. If you or one of your companions harms the target, the spells ends.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, you can affect one additional beast t level above 1st.",
+        `This spell lets you convince a beast that you mean it no harm. Choose a beast that you can see within range. It must see and hear you. If the beast’s Intelligence is 4 or higher, the spell fails. Otherwise, the beast must succeed on a Wisdom saving throw or be ${link("charmed")} by you for the spell’s duration. If you or one of your companions harms the target, the spells ends.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, you can affect one additional beast t level above 1st.`,
     ),
     spell(
         "bane",
@@ -95,7 +97,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["bard", "druid", "sorcerer", "warlock", "wizard"],
         },
-        "You attempt to charm a humanoid you can see within range. It must make a Wisdom saving throw, and does so with advantage if you or your companions are fighting it. If it fails the saving throw, it is [charmed](compendium:srd-5-1/charmed) by you until the spell ends or until you or your companions do anything harmful to it. The [charmed](compendium:srd-5-1/charmed) creature regards you as a friendly acquaintance. When the spell ends, the creature knows it was [charmed](compendium:srd-5-1/charmed) by you.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.",
+        `You attempt to charm a humanoid you can see within range. It must make a Wisdom saving throw, and does so with advantage if you or your companions are fighting it. If it fails the saving throw, it is ${link("charmed")} by you until the spell ends or until you or your companions do anything harmful to it. The ${link("charmed")} creature regards you as a friendly acquaintance. When the spell ends, the creature knows it was ${link("charmed")} by you.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.`,
     ),
     spell(
         "color-spray",
@@ -115,7 +117,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["sorcerer", "wizard"],
         },
-        "A dazzling array of flashing, colored light springs from your hand. Roll 6d10; the total is how many hit points of creatures this spell can effect. Creatures in a 15-foot cone originating from you are affected in ascending order of their current hit points (ignoring [unconscious](compendium:srd-5-1/unconscious) creatures and creatures that can’t see).\n\nStarting with the creature that has the lowest current hit points, each creature affected by this spell is [blinded](compendium:srd-5-1/blinded) until the spell ends. Subtract each creature’s hit points from the total before moving on to the creature with the next lowest hit points. A creature’s hit points must be equal to or less than the remaining total for that creature to be affected.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, roll an additional 2d10 for each slot level above 1st.",
+        `A dazzling array of flashing, colored light springs from your hand. Roll 6d10; the total is how many hit points of creatures this spell can effect. Creatures in a 15-foot cone originating from you are affected in ascending order of their current hit points (ignoring ${link("unconscious")} creatures and creatures that can’t see).\n\nStarting with the creature that has the lowest current hit points, each creature affected by this spell is ${link("blinded")} until the spell ends. Subtract each creature’s hit points from the total before moving on to the creature with the next lowest hit points. A creature’s hit points must be equal to or less than the remaining total for that creature to be affected.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, roll an additional 2d10 for each slot level above 1st.`,
     ),
     spell(
         "command",
@@ -131,7 +133,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["cleric", "paladin"],
         },
-        "You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. The spell has no effect if the target is undead, if it doesn’t understand your language, or if your command is directly harmful to it.\n\nSome typical commands and their effects follow. You might issue a command other than one described here. If you do so, the GM determines how the target behaves. If the target can’t follow your command, the spell ends.\n\n**Approach.** The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you.\n\n**Drop.** The target drops whatever it is holding and then ends its turn.\n\n**Flee.** The target spends its turn moving away from you by the fastest available means.\n\n**Grovel.** The target falls [prone](compendium:srd-5-1/prone) and then ends its turn.\n\n**Halt.** The target doesn’t move and takes no actions. A flying creature stays aloft, provided that it is able to do so. If it must move to stay aloft, it flies the minimum distance needed to remain in the air.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, you can affect one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.",
+        `You speak a one-word command to a creature you can see within range. The target must succeed on a Wisdom saving throw or follow the command on its next turn. The spell has no effect if the target is undead, if it doesn’t understand your language, or if your command is directly harmful to it.\n\nSome typical commands and their effects follow. You might issue a command other than one described here. If you do so, the GM determines how the target behaves. If the target can’t follow your command, the spell ends.\n\n**Approach.** The target moves toward you by the shortest and most direct route, ending its turn if it moves within 5 feet of you.\n\n**Drop.** The target drops whatever it is holding and then ends its turn.\n\n**Flee.** The target spends its turn moving away from you by the fastest available means.\n\n**Grovel.** The target falls ${link("prone")} and then ends its turn.\n\n**Halt.** The target doesn’t move and takes no actions. A flying creature stays aloft, provided that it is able to do so. If it must move to stay aloft, it flies the minimum distance needed to remain in the air.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, you can affect one additional creature for each slot level above 1st. The creatures must be within 30 feet of each other when you target them.`,
     ),
     spell(
         "comprehend-languages",
@@ -279,7 +281,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["druid"],
         },
-        "Grasping weeds and vines sprout from the ground in a 20-foot square starting from a point within range. For the duration, these plants turn the ground in the area into difficult terrain.\n\nA creature in the area when you cast the spell must succeed on a Strength saving throw or be [restrained](compendium:srd-5-1/restrained) by the entangling plants until the spell ends. A creature [restrained](compendium:srd-5-1/restrained) by the plants can use its action to make a Strength check against your spell save DC. On a success, it frees itself.\n\nWhen the spell ends, the conjured plants wilt away.",
+        `Grasping weeds and vines sprout from the ground in a 20-foot square starting from a point within range. For the duration, these plants turn the ground in the area into difficult terrain.\n\nA creature in the area when you cast the spell must succeed on a Strength saving throw or be ${link("restrained")} by the entangling plants until the spell ends. A creature ${link("restrained")} by the plants can use its action to make a Strength check against your spell save DC. On a success, it frees itself.\n\nWhen the spell ends, the conjured plants wilt away.`,
     ),
     spell(
         "expeditious-retreat",
@@ -311,7 +313,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["bard", "druid"],
         },
-        "Each object in a 20-foot cube within range is outlined in blue, green, or violet light (your choice). Any creature in the area when the spell is cast is also outlined in light if it fails a Dexterity saving throw. For the duration, objects and affected creatures shed dim light in a 10-foot radius.\n\nAny attack roll against an affected creature or object has advantage if the attacker can see it, and the affected creature or object can’t benefit from being [invisible](compendium:srd-5-1/invisible).",
+        `Each object in a 20-foot cube within range is outlined in blue, green, or violet light (your choice). Any creature in the area when the spell is cast is also outlined in light if it fails a Dexterity saving throw. For the duration, objects and affected creatures shed dim light in a 10-foot radius.\n\nAny attack roll against an affected creature or object has advantage if the attacker can see it, and the affected creature or object can’t benefit from being ${link("invisible")}.`,
     ),
     spell(
         "false-life",
@@ -429,7 +431,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["wizard"],
         },
-        "Slick grease covers the ground in a 10-foot square centered on a point within range and turns it into difficult terrain for the duration.\n\nWhen the grease appears, each creature standing in its area must succeed on a Dexterity saving throw or fall [prone](compendium:srd-5-1/prone). A creature that enters the area or ends its turn there must also succeed on a Dexterity saving throw or fall [prone](compendium:srd-5-1/prone).",
+        `Slick grease covers the ground in a 10-foot square centered on a point within range and turns it into difficult terrain for the duration.\n\nWhen the grease appears, each creature standing in its area must succeed on a Dexterity saving throw or fall ${link("prone")}. A creature that enters the area or ends its turn there must also succeed on a Dexterity saving throw or fall ${link("prone")}.`,
     ),
     spell(
         "guiding-bolt",
@@ -494,7 +496,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["bard", "paladin"],
         },
-        "A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to being [frightened](compendium:srd-5-1/frightened) and gains temporary hit points equal to your spellcasting ability modifier at the start of each of its turns. When the spell ends, the target loses any remaining temporary hit points from this spell.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.",
+        `A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to being ${link("frightened")} and gains temporary hit points equal to your spellcasting ability modifier at the start of each of its turns. When the spell ends, the target loses any remaining temporary hit points from this spell.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each slot level above 1st.`,
     ),
     spell(
         "hideous-laughter",
@@ -510,7 +512,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["bard", "wizard"],
         },
-        "A creature of your choice that you can see within range perceives everything as hilariously funny and falls into fits of laughter if this spell affects it. The target must succeed on a Wisdom saving throw or fall [prone](compendium:srd-5-1/prone), becoming [incapacitated](compendium:srd-5-1/incapacitated) and unable to stand up for the duration. A creature with an Intelligence score of 4 or less isn’t affected.\n\nAt the end of each of its turns, and each time it takes damage, the target can make another Wisdom saving throw. The target has advantage on the saving throw if it’s triggered by damage. On a success, the spell ends.",
+        `A creature of your choice that you can see within range perceives everything as hilariously funny and falls into fits of laughter if this spell affects it. The target must succeed on a Wisdom saving throw or fall ${link("prone")}, becoming ${link("incapacitated")} and unable to stand up for the duration. A creature with an Intelligence score of 4 or less isn’t affected.\n\nAt the end of each of its turns, and each time it takes damage, the target can make another Wisdom saving throw. The target has advantage on the saving throw if it’s triggered by damage. On a success, the spell ends.`,
     ),
     spell(
         "hunters-mark",
@@ -662,7 +664,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["cleric", "paladin", "warlock", "wizard"],
         },
-        "Until the spell ends, one willing creature you touch is protected against certain types of creatures: aberrations, celestials, elementals, fey, fiends, and undead.\n\nThe protection grants several benefits. Creatures of those types have disadvantage on attack rolls against the target. The target also can’t be [charmed](compendium:srd-5-1/charmed), [frightened](compendium:srd-5-1/frightened), or possessed by them. If the target is already [charmed](compendium:srd-5-1/charmed), [frightened](compendium:srd-5-1/frightened), or possessed by such a creature, the target has advantage on any new saving throw against the relevant effect.",
+        `Until the spell ends, one willing creature you touch is protected against certain types of creatures: aberrations, celestials, elementals, fey, fiends, and undead.\n\nThe protection grants several benefits. Creatures of those types have disadvantage on attack rolls against the target. The target also can’t be ${link("charmed")}, ${link("frightened")}, or possessed by them. If the target is already ${link("charmed")}, ${link("frightened")}, or possessed by such a creature, the target has advantage on any new saving throw against the relevant effect.`,
     ),
     spell(
         "purify-food-and-drink",
@@ -703,8 +705,7 @@ export const level1Spells = [
             level: 1,
             school: "Abjuration",
             castingTime: "1 reaction",
-            trigger:
-                "when you are hit by an attack or targeted by the [magic missile](compendium:srd-5-1/magic-missile) spell",
+            trigger: `when you are hit by an attack or targeted by the ${link("magic-missile")} spell`,
             range: "Self",
             components: { verbal: true, somatic: true, material: null },
             duration: "1 round",
@@ -712,7 +713,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["sorcerer", "wizard"],
         },
-        "An [invisible](compendium:srd-5-1/invisible) barrier of magical force appears and protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack, and you take no damage from magic missile.",
+        `An ${link("invisible")} barrier of magical force appears and protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack, and you take no damage from magic missile.`,
     ),
     spell(
         "shield-of-faith",
@@ -764,7 +765,7 @@ export const level1Spells = [
             ritual: false,
             classes: ["bard", "sorcerer", "wizard"],
         },
-        "This spell sends creatures into a magical slumber. Roll 5d8; the total is how many hit points of creatures this spell can affect. Creatures within 20 feet of a point you choose within range are affected in ascending order of their current hit points (ignoring [unconscious](compendium:srd-5-1/unconscious) creatures).\n\nStarting with the creature that has the lowest current hit points, each creature affected by this spell falls [unconscious](compendium:srd-5-1/unconscious) until the spell ends, the sleeper takes damage, or someone uses an action to shake or slap the sleeper awake. Subtract each creature’s hit points from the total before moving on to the creature with the next lowest hit points. A creature’s hit points must be equal to or less than the remaining total for that creature to be affected.\n\nUndead and creatures immune to being [charmed](compendium:srd-5-1/charmed) aren’t affected by this spell.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, roll an additional 2d8 for each slot level above 1st.",
+        `This spell sends creatures into a magical slumber. Roll 5d8; the total is how many hit points of creatures this spell can affect. Creatures within 20 feet of a point you choose within range are affected in ascending order of their current hit points (ignoring ${link("unconscious")} creatures).\n\nStarting with the creature that has the lowest current hit points, each creature affected by this spell falls ${link("unconscious")} until the spell ends, the sleeper takes damage, or someone uses an action to shake or slap the sleeper awake. Subtract each creature’s hit points from the total before moving on to the creature with the next lowest hit points. A creature’s hit points must be equal to or less than the remaining total for that creature to be affected.\n\nUndead and creatures immune to being ${link("charmed")} aren’t affected by this spell.\n\n**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, roll an additional 2d8 for each slot level above 1st.`,
     ),
     spell(
         "speak-with-animals",
@@ -812,6 +813,6 @@ export const level1Spells = [
             ritual: true,
             classes: ["bard", "warlock", "wizard"],
         },
-        "This spell creates an [invisible](compendium:srd-5-1/invisible), mindless, shapeless force that performs simple tasks at your command until the spell ends. The servant springs into existence in an unoccupied space on the ground within range. It has AC 10, 1 hit point, and a Strength of 2, and it can’t attack. If it drops to 0 hit points, the spell ends.\n\nOnce on each of your turns as a bonus action, you can mentally command the servant to move up to 15 feet and interact with an object. The servant can perform simple tasks that a human servant could do, such as fetching things, cleaning, mending, folding clothes, lighting fires, serving food, and pouring wine. Once you give the command, the servant performs the task to the best of its ability until it completes the task, then waits for your next command.\n\nIf you command the servant to perform a task that would move it more than 60 feet away from you, the spell ends.",
+        `This spell creates an ${link("invisible")}, mindless, shapeless force that performs simple tasks at your command until the spell ends. The servant springs into existence in an unoccupied space on the ground within range. It has AC 10, 1 hit point, and a Strength of 2, and it can’t attack. If it drops to 0 hit points, the spell ends.\n\nOnce on each of your turns as a bonus action, you can mentally command the servant to move up to 15 feet and interact with an object. The servant can perform simple tasks that a human servant could do, such as fetching things, cleaning, mending, folding clothes, lighting fires, serving food, and pouring wine. Once you give the command, the servant performs the task to the best of its ability until it completes the task, then waits for your next command.\n\nIf you command the servant to perform a task that would move it more than 60 feet away from you, the spell ends.`,
     ),
 ];

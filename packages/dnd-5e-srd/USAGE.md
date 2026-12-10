@@ -33,7 +33,7 @@ At runtime the SRD mod is a separate mod that PlanarAlly loads on its own, and y
 ### Getting the service
 
 ```ts
-const SRD_MOD: SrdModTag = "srd-5-1";
+const SRD_MOD: SrdModTag = "planarally.dnd-srd-5-1";
 
 function characterService(): CharacterService | undefined {
     return api.getModApi<SrdModApi>(SRD_MOD)?.character;
@@ -183,6 +183,6 @@ api.compendium.register([lunar], { name: "Classes" });
   in the same collection.
 - `path` puts an entry in a folder, e.g. a subclass under its class's name, like the SRD mod does.
 - Entry bodies are Markdown. Link to another entry with its ref, `${mod}/${id}`:
-  `[poisoned](compendium:srd-5-1/poisoned)`.
+  `[poisoned](compendium:planarally.dnd-srd-5-1/poisoned)`.
 
 The `dnd-5e-extras` package is a working example that adds a subclass, a background and a spell.

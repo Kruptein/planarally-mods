@@ -46,7 +46,7 @@ import { api, openedCharacterSheet } from "../context";
 import { createEmptyCharacter, type Character, type DerivedStats } from "./sheet";
 
 const SYSTEM = "dnd-5e";
-const SRD_MOD: SrdModTag = "srd-5-1";
+const SRD_MOD: SrdModTag = "planarally.dnd-srd-5-1";
 const SAVE_DELAY = 500;
 
 export interface SheetAbility {

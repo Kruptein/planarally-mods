@@ -1,0 +1,21 @@
+manifestVersion = 2
+
+[mod]
+tag = "planarally.dnd-5e-char-sheet"
+name = "DND 5e Character Sheet"
+version = "0.2.0"
+modApi = "^0.8.0"
+author = "PlanarAlly"
+shortDescription = "DND 5e Character Sheet"
+
+description = """
+This is a sample character sheet that uses the `dnd-5e` schema provided by the SRD 5.1 mod.
+
+This adds a context menu to shapes you have edit access to and to characters in the characters list, allowing you to interact with a character sheet.
+An open sheet stays open when you change locations.
+
+The sheet is mostly automated, but not 100% complete yet.
+"""
+
+[dependencies]
+"planarally.dnd-srd-5-1" = "^0.2.0"

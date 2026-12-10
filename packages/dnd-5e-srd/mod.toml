@@ -1,8 +1,10 @@
+manifestVersion = 2
+
 [mod]
-apiSchema = "0.1.0"
-tag = "srd-5-1"
-name = "SRD 5.1"
+tag = "planarally.dnd-srd-5-1"
+name = "D&D SRD 5.1"
 version = "0.2.0"
+modApi = "^0.8.0"
 author = "PlanarAlly"
 shortDescription = "5E compatible reference for the SRD 5.1"
 
