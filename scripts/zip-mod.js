@@ -1,8 +1,9 @@
 import { createWriteStream, existsSync } from 'fs';
-import { mkdir } from 'fs/promises';
+import { mkdir, readFile } from 'fs/promises';
 import { join, resolve } from 'path';
 import { fileURLToPath } from 'url';
 import { ZipArchive } from 'archiver';
+import { parse } from 'smol-toml';
 
 const packageName = process.argv[2];
 
@@ -32,9 +33,15 @@ if (!existsSync(distDir)) {
     process.exit(1);
 }
 
+const version = parse(await readFile(modToml, 'utf8')).mod?.version;
+if (typeof version !== 'string') {
+    console.error(`Package ${packageName} has no [mod] version in its mod.toml`);
+    process.exit(1);
+}
+
 await mkdir(distZipDir, { recursive: true });
 
-const outputZip = join(distZipDir, `${packageName}.pam`);
+const outputZip = join(distZipDir, `${packageName}-${version}.pam`);
 
 console.log(`Creating zip for ${packageName}...`);
 
