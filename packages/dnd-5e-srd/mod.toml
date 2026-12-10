@@ -3,7 +3,7 @@ manifestVersion = 2
 [mod]
 tag = "planarally.dnd-srd-5-1"
 name = "D&D SRD 5.1"
-version = "0.2.0"
+version = "0.3.0"
 modApi = "^0.8.0"
 author = "PlanarAlly"
 shortDescription = "5E compatible reference for the SRD 5.1"
